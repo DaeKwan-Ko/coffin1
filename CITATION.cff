@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite this software and the associated study."
+title: "coffin1: Whole-genome sequencing and RNA-seq analysis scripts for the Arabidopsis MORG1 study"
+type: software
+authors:
+  - family-names: Ko
+    given-names: Dae Kwan
+    affiliation: Michigan State University
+version: "1.0.0"
+repository-code: "https://github.com/DaeKwan-Ko/coffin1"
